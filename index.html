@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>q4 practice2</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <h1>switch statement</h1>
+
+
+    <button class="btn btn-info" onclick="teamRank()">Rank</button>
+
+    <script>
+        function teamRank(){
+            var rank = "1st";
+
+            var message = "";
+
+
+            switch(true){
+                case (rank <= "1st"):
+                    message = "Champions!";
+                    break;
+
+                case (rank <= "2nd"):
+                    message = "first runner up!";
+                    break;
+
+                case (rank <= "3rd"):
+                    message = "second runner up!";
+                    break;
+
+                case (rank <= "4th"):
+                    message = "loser";
+                    break;
+            }
+            alert(message)
+        }
+    </script>
+</body>
+</html>
