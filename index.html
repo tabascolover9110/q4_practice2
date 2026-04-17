@@ -20,21 +20,24 @@
 
 
             switch(true){
-                case (rank <= "1st"):
+                case (rank === "1st"):
                     message = "Champions!";
                     break;
 
-                case (rank <= "2nd"):
+                case (rank === "2nd"):
                     message = "first runner up!";
                     break;
 
-                case (rank <= "3rd"):
+                case (rank === "3rd"):
                     message = "second runner up!";
                     break;
 
-                case (rank <= "4th"):
+                case (rank === "4th"):
                     message = "loser";
                     break;
+
+                default:
+                    message = "error";   
             }
             alert(message)
         }
